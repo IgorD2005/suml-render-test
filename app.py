@@ -35,7 +35,7 @@ profit = balance - deposited
 profit_pct = profit / deposited * 100 if deposited else 0.0
 
 # --- strona główna ---
-st.title("💰 Szybki Kalkulator Oszczędności")
+st.title("💰 Szybki Kalkulator Oszczędnościv2")
 st.write("Zmieniaj parametry w panelu po lewej i sprawdzaj, jak rośnie kapitał.")
 
 c1, c2, c3 = st.columns(3)
